@@ -51,7 +51,7 @@ gestellt.
 Für die Einheit an der senkrechten Kamera wurde dabei die Platinen
 Schaltung vermessen. Der Schaltplan ist in Abbildung 93 dargestellt.
 
-<img src="media\image94.png" style="width:4.39463in;height:1.9685in" />
+<img src="media/image94.png" style="width:4.39463in;height:1.9685in" />
 
 <span id="_Ref57816738" class="anchor"></span>Abbildung 93 Schaltplan
 Kameralicht
