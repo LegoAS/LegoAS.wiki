@@ -41,7 +41,7 @@ nach oben hin genügend Platz für die zu diesem Zeitpunkt noch nicht
 feststehende Portionierungseinheit zu lassen. Das finale Rahmendesign
 kann aus Abbildung 12 entnommen werden.
 
-<img src="media\image13.png" style="width:1.2234in;height:1.9685in" />
+<img src="media/image13.png" style="width:1.2234in;height:1.9685in" />
 
 <span id="_Ref57755334" class="anchor"></span>Abbildung 12
 Maschinenrahmen CAD-Zeichnung
@@ -76,13 +76,13 @@ Steine senkrecht in die Eimer gelenkt werden.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image14.png" style="width:0.99203in;height:1.5748in" /></p>
+<td><p><img src="media/image14.png" style="width:0.99203in;height:1.5748in" /></p>
 <p><span id="_Ref56859602" class="anchor"></span>Abbildung 13 Halterung_Ring_Auswurf CAD-Zeichnung</p></td>
-<td><p><img src="media\image15.png" style="width:0.99914in;height:1.5748in" /></p>
+<td><p><img src="media/image15.png" style="width:0.99914in;height:1.5748in" /></p>
 <p><span id="_Ref56859669" class="anchor"></span>Abbildung 14 Arm_Ring_Auswurf CAD-Zeichnung</p></td>
-<td><p><img src="media\image16.png" style="width:1.49487in;height:1.5748in" /></p>
+<td><p><img src="media/image16.png" style="width:1.49487in;height:1.5748in" /></p>
 <p><span id="_Ref56859654" class="anchor"></span>Abbildung 15 Annahme_Röhre_Auswurf CAD-Zeichnung</p></td>
-<td><p><img src="media\image17.png" style="width:2.11194in;height:1.57401in" /></p>
+<td><p><img src="media/image17.png" style="width:2.11194in;height:1.57401in" /></p>
 <p><span id="_Toc66795138" class="anchor"></span>Abbildung 16 Ring_Auswurf CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -96,13 +96,13 @@ dadurch in eine der zehn Annahmeröhren lenken.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image18.PNG" style="width:0.82718in;height:1.5748in" /></p>
+<td><p><img src="media/image18.PNG" style="width:0.82718in;height:1.5748in" /></p>
 <p><span id="_Ref57755762" class="anchor"></span>Abbildung 17 Halter_Motor_Auswurf CAD-Zeichnung</p></td>
-<td><p><img src="media\image19.png" style="width:2.07282in;height:1.39642in" /></p>
+<td><p><img src="media/image19.png" style="width:2.07282in;height:1.39642in" /></p>
 <p><span id="_Ref57755846" class="anchor"></span>Abbildung 18 Platte_Motor_Auswurf mit Sensor CAD-Zeichnung</p></td>
-<td><p><img src="media\image20.png" style="width:1.24912in;height:1.5748in" /></p>
+<td><p><img src="media/image20.png" style="width:1.24912in;height:1.5748in" /></p>
 <p><span id="_Ref57755814" class="anchor"></span>Abbildung 19 Rohr_Auswurf CAD-Zeichnung</p></td>
-<td><p><img src="media\image21.png" style="width:1.00921in;height:1.5748in" /></p>
+<td><p><img src="media/image21.png" style="width:1.00921in;height:1.5748in" /></p>
 <p><span id="_Toc66795142" class="anchor"></span>Abbildung 20 Motor_Auswurf CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -131,21 +131,21 @@ Drehteller.
 <table>
 <thead>
 <tr class="header">
-<th><p><img src="media\image22.jpg" style="width:1.5748in;height:1.5748in" /></p>
+<th><p><img src="media/image22.jpg" style="width:1.5748in;height:1.5748in" /></p>
 <p><span id="_Ref57756361" class="anchor"></span>Abbildung 21 Drehteller Bambus[14]</p></th>
-<th><p><img src="media\image23.png" style="width:1.05291in;height:1.5748in" /></p>
+<th><p><img src="media/image23.png" style="width:1.05291in;height:1.5748in" /></p>
 <p><span id="_Ref57756420" class="anchor"></span>Abbildung 22 Stütze_Eimer_Auswurf CAD-Zeichnung</p></th>
-<th><p><img src="media\image24.png" style="width:1.24635in;height:1.5748in" /></p>
+<th><p><img src="media/image24.png" style="width:1.24635in;height:1.5748in" /></p>
 <p><span id="_Ref57756396" class="anchor"></span>Abbildung 23 Klemmring_Eimer_Auswurf CAD-Zeichnung</p></th>
-<th><p><img src="media\image25.png" style="width:1.78599in;height:1.5748in" /></p>
+<th><p><img src="media/image25.png" style="width:1.78599in;height:1.5748in" /></p>
 <p><span id="_Toc66795146" class="anchor"></span>Abbildung 24 Zusammenbau_Drehteller CAD-Zeichnung</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image26.PNG" style="width:1.488in;height:1.574in" /></p>
+<td><p><img src="media/image26.PNG" style="width:1.488in;height:1.574in" /></p>
 <p><span id="_Ref57756223" class="anchor"></span>Abbildung 25 Stabilisierung_Auswurf CAD-Zeichnung</p></td>
-<td><p><img src="media\image27.png" style="width:1.74184in;height:1.5748in" /></p>
+<td><p><img src="media/image27.png" style="width:1.74184in;height:1.5748in" /></p>
 <p><span id="_Ref57756538" class="anchor"></span>Abbildung 26 Halter_Drehteller_Auswurf CAD-Zeichnung</p></td>
 <td></td>
 <td></td>
@@ -173,13 +173,13 @@ Fläche. Diese sind auch aus weißem Filament gedruckt.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image28.png" style="width:1.31732in;height:1.5748in" /></p>
+<td><p><img src="media/image28.png" style="width:1.31732in;height:1.5748in" /></p>
 <p><span id="_Ref57757075" class="anchor"></span>Abbildung 27 Röhre_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image29.PNG" style="width:1.18835in;height:1.57361in" /></p>
+<td><p><img src="media/image29.PNG" style="width:1.18835in;height:1.57361in" /></p>
 <p><span id="_Ref57757108" class="anchor"></span>Abbildung 28 Boden_Röhre_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image30.PNG" style="width:0.65165in;height:1.5748in" /></p>
+<td><p><img src="media/image30.PNG" style="width:0.65165in;height:1.5748in" /></p>
 <p><span id="_Ref57757266" class="anchor"></span>Abbildung 29 Fixierung_Röhre_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image31.png" style="width:2.07547in;height:1.57408in" /></p>
+<td><p><img src="media/image31.png" style="width:2.07547in;height:1.57408in" /></p>
 <p><span id="_Toc66795152" class="anchor"></span>Abbildung 30 Zusammenbau_Röhre_Erkennung CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -195,13 +195,13 @@ schützt ein Stopper (Abbildung 34) am Ende der Achse.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image32.PNG" style="width:0.78068in;height:1.5748in" /></p>
+<td><p><img src="media/image32.PNG" style="width:0.78068in;height:1.5748in" /></p>
 <p><span id="_Ref57757344" class="anchor"></span>Abbildung 31 Halter_Motor_Erkennng CAD-Zeichnung</p></td>
-<td><p><img src="media\image33.PNG" style="width:1.41013in;height:1.5748in" /></p>
+<td><p><img src="media/image33.PNG" style="width:1.41013in;height:1.5748in" /></p>
 <p><span id="_Ref57757454" class="anchor"></span>Abbildung 32 Motor_Achsadapter CAD-Zeichnung</p></td>
-<td><p><img src="media\image34.PNG" style="width:0.76037in;height:1.5748in" /></p>
+<td><p><img src="media/image34.PNG" style="width:0.76037in;height:1.5748in" /></p>
 <p><span id="_Ref57757502" class="anchor"></span>Abbildung 33 Halter_Lager_Erkennung mit Deckel CAD-Zeichnung</p></td>
-<td><p><img src="media\image35.PNG" style="width:0.76519in;height:1.5748in" /></p>
+<td><p><img src="media/image35.PNG" style="width:0.76519in;height:1.5748in" /></p>
 <p><span id="_Ref57757620" class="anchor"></span>Abbildung 34 Stopper_Erkennung CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -209,7 +209,7 @@ schützt ein Stopper (Abbildung 34) am Ende der Achse.
 
 Zusammengebaut auf den Aluminiumprofilen sieht dies dann wie folgt aus:
 
-<img src="media\image36.png" style="width:3.44395in;height:1.9685in" />
+<img src="media/image36.png" style="width:3.44395in;height:1.9685in" />
 
 <span id="_Toc66795157" class="anchor"></span>Abbildung 35
 Erkennungseinheit CAD-Zeichnung
@@ -228,11 +228,11 @@ Schrauben benutzbaren Anschluss haben.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image37.png" style="width:1.70877in;height:1.5748in" /></p>
+<td><p><img src="media/image37.png" style="width:1.70877in;height:1.5748in" /></p>
 <p><span id="_Ref57757941" class="anchor"></span>Abbildung 36 Kamera_Gehäuse_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image38.png" style="width:1.74978in;height:1.5748in" /></p>
+<td><p><img src="media/image38.png" style="width:1.74978in;height:1.5748in" /></p>
 <p><span id="_Ref57757943" class="anchor"></span>Abbildung 37 Kamera_Deckel_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image39.png" style="width:3.0883in;height:1.5748in" /></p>
+<td><p><img src="media/image39.png" style="width:3.0883in;height:1.5748in" /></p>
 <p><span id="_Toc66795160" class="anchor"></span>Abbildung 38 Kamera Zusammenbau</p></td>
 </tr>
 </tbody>
@@ -254,11 +254,11 @@ beinhaltet (Abbildung 40).
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image40.png" style="width:2.11248in;height:1.5748in" /></p>
+<td><p><img src="media/image40.png" style="width:2.11248in;height:1.5748in" /></p>
 <p><span id="_Ref57758310" class="anchor"></span>Abbildung 39 Kamera0 Positionsbestimmung Schritt 1</p></td>
-<td><p><img src="media\image41.png" style="width:2.1088in;height:1.5748in" /></p>
+<td><p><img src="media/image41.png" style="width:2.1088in;height:1.5748in" /></p>
 <p><span id="_Ref57758350" class="anchor"></span>Abbildung 40 Kamera0 Positionsbestimmung Schritt 2</p></td>
-<td><p><img src="media\image42.png" style="width:1.67803in;height:1.5748in" /></p>
+<td><p><img src="media/image42.png" style="width:1.67803in;height:1.5748in" /></p>
 <p><span id="_Toc66795163" class="anchor"></span>Abbildung 41 Kamera0 Positionsbestimmung Schritt 3</p></td>
 </tr>
 </tbody>
@@ -271,13 +271,13 @@ aufgrund seiner Größe aus zwei Teilen.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image43.png" style="width:1.39801in;height:1.5748in" /></p>
+<td><p><img src="media/image43.png" style="width:1.39801in;height:1.5748in" /></p>
 <p><span id="_Toc66795164" class="anchor"></span>Abbildung 42 Halter_Kamera0_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image44.png" style="width:1.53125in;height:1.57372in" /></p>
+<td><p><img src="media/image44.png" style="width:1.53125in;height:1.57372in" /></p>
 <p><span id="_Toc66795165" class="anchor"></span>Abbildung 43 Halter_Kamera1_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image45.png" style="width:1.125in;height:1.57366in" /></p>
+<td><p><img src="media/image45.png" style="width:1.125in;height:1.57366in" /></p>
 <p><span id="_Toc66795166" class="anchor"></span>Abbildung 44 Halter_Kamera2_Profilseite_Erkennung mit Kameraseite CAD-Zeichnung</p></td>
-<td><p><img src="media\image46.png" style="width:1.27083in;height:1.57417in" /></p>
+<td><p><img src="media/image46.png" style="width:1.27083in;height:1.57417in" /></p>
 <p><span id="_Toc66795167" class="anchor"></span>Abbildung 45 Kamerahalter Zusammenbau CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -302,13 +302,13 @@ gleichzeitig die Anbindung an Kamera 2 ist. Eine Kabelausführung
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image47.png" style="width:1.70003in;height:1.5748in" /></p>
+<td><p><img src="media/image47.png" style="width:1.70003in;height:1.5748in" /></p>
 <p><span id="_Ref57758725" class="anchor"></span>Abbildung 46 LED_Kamera_Basis_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image48.png" style="width:1.60252in;height:1.5748in" /></p>
+<td><p><img src="media/image48.png" style="width:1.60252in;height:1.5748in" /></p>
 <p><span id="_Ref57758754" class="anchor"></span>Abbildung 47 LED_Kamera_Deckel_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image49.PNG" style="width:0.86518in;height:1.5748in" /></p>
+<td><p><img src="media/image49.PNG" style="width:0.86518in;height:1.5748in" /></p>
 <p><span id="_Ref57758863" class="anchor"></span>Abbildung 48 LED_Kamera_Kabelausführung_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image50.png" style="width:1.34829in;height:1.5748in" /></p>
+<td><p><img src="media/image50.png" style="width:1.34829in;height:1.5748in" /></p>
 <p><span id="_Toc66795171" class="anchor"></span>Abbildung 49 LED-Kamera Zusammenbau CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -321,9 +321,9 @@ cm große Platine wurde dabei nur mit einer einfachen Halterung
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image51.png" style="width:2.36925in;height:1.53146in" /></p>
+<td><p><img src="media/image51.png" style="width:2.36925in;height:1.53146in" /></p>
 <p><span id="_Ref57758932" class="anchor"></span>Abbildung 50 Halterung_LED_Platine_Erkennung CAD-Zeichnung</p></td>
-<td><p><img src="media\image52.png" style="width:1.82355in;height:1.42611in" /></p>
+<td><p><img src="media/image52.png" style="width:1.82355in;height:1.42611in" /></p>
 <p><span id="_Toc66795173" class="anchor"></span>Abbildung 51 LED-Platine Zusammenbau CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -342,11 +342,11 @@ Schirme (Abbildung 52 und Abbildung 53) sind in Abbildung 54 zu sehen.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image53.png" style="width:2.23419in;height:1.5748in" /></p>
+<td><p><img src="media/image53.png" style="width:2.23419in;height:1.5748in" /></p>
 <p><span id="_Ref59634239" class="anchor"></span>Abbildung 52 Kameraschirm_Vorne_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image54.png" style="width:2.11677in;height:1.5748in" /></p>
+<td><p><img src="media/image54.png" style="width:2.11677in;height:1.5748in" /></p>
 <p><span id="_Ref59634241" class="anchor"></span>Abbildung 53 Kameraschirm_Hinten_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image55.png" style="width:1.78113in;height:1.5748in" /></p>
+<td><p><img src="media/image55.png" style="width:1.78113in;height:1.5748in" /></p>
 <p><span id="_Ref59634173" class="anchor"></span>Abbildung 54 Kameraschirme eingebaut CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -362,9 +362,9 @@ Magnet diesen auslöst (Abbildung 55 und Abbildung 56).
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image56.png" style="width:1.69691in;height:1.5748in" /></p>
+<td><p><img src="media/image56.png" style="width:1.69691in;height:1.5748in" /></p>
 <p><span id="_Ref57759188" class="anchor"></span>Abbildung 55 Halter_Sensor_Erkennung mit Sensor CAD-Zeichnung</p></td>
-<td><p><img src="media\image57.png" style="width:1.36061in;height:1.5748in" /></p>
+<td><p><img src="media/image57.png" style="width:1.36061in;height:1.5748in" /></p>
 <p><span id="_Ref57759189" class="anchor"></span>Abbildung 56 Hall-Sensor Zusammenbau Erkennung CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -391,13 +391,13 @@ Vereinzelungsgeschwindigkeit einzustellen. Eine Scheibe mit Lippe
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image58.PNG" style="width:1.04167in;height:1.57354in" /></p>
+<td><p><img src="media/image58.PNG" style="width:1.04167in;height:1.57354in" /></p>
 <p><span id="_Ref57760334" class="anchor"></span>Abbildung 57 Halter_Motor_Profil_KleineR_Vereinzelung mit Adapter CAD-Zeichnung</p></td>
-<td><p><img src="media\image59.PNG" style="width:1.20313in;height:1.5748in" /></p>
+<td><p><img src="media/image59.PNG" style="width:1.20313in;height:1.5748in" /></p>
 <p><span id="_Ref57760551" class="anchor"></span>Abbildung 58 Adapter_Röhre_KleineR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image60.png" style="width:1.47917in;height:1.57404in" /></p>
+<td><p><img src="media/image60.png" style="width:1.47917in;height:1.57404in" /></p>
 <p><span id="_Ref57760206" class="anchor"></span>Abbildung 59 Röhre_KleineR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image61.png" style="width:1.51281in;height:1.57431in" /></p>
+<td><p><img src="media/image61.png" style="width:1.51281in;height:1.57431in" /></p>
 <p><span id="_Toc66795182" class="anchor"></span>Abbildung 60 Kleine Röhre Zusammenbau</p></td>
 </tr>
 </tbody>
@@ -416,13 +416,13 @@ soll.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image62.PNG" style="width:1.33962in;height:1.5748in" /></p>
+<td><p><img src="media/image62.PNG" style="width:1.33962in;height:1.5748in" /></p>
 <p><span id="_Ref57760569" class="anchor"></span>Abbildung 61 Halter_Arm_KleineR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image63.png" style="width:1.40625in;height:1.57382in" /></p>
+<td><p><img src="media/image63.png" style="width:1.40625in;height:1.57382in" /></p>
 <p><span id="_Ref57760584" class="anchor"></span>Abbildung 62 Arm_KleineR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image64.PNG" style="width:1.4375in;height:1.57373in" /></p>
+<td><p><img src="media/image64.PNG" style="width:1.4375in;height:1.57373in" /></p>
 <p><span id="_Ref57760647" class="anchor"></span>Abbildung 63 Führung_KleineR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image65.png" style="width:1.35141in;height:1.5748in" /></p>
+<td><p><img src="media/image65.png" style="width:1.35141in;height:1.5748in" /></p>
 <p><span id="_Toc66795186" class="anchor"></span>Abbildung 64 Kleine Röhre Gestell Zusammenbau</p></td>
 </tr>
 </tbody>
@@ -439,9 +439,9 @@ zwei oder ein Sensor verbaut werden kann.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image66.png" style="width:1.91472in;height:1.5748in" /></p>
+<td><p><img src="media/image66.png" style="width:1.91472in;height:1.5748in" /></p>
 <p><span id="_Ref57813328" class="anchor"></span>Abbildung 65 Halter_IRSensor_KleineR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image67.png" style="width:2.65467in;height:1.5748in" /></p>
+<td><p><img src="media/image67.png" style="width:2.65467in;height:1.5748in" /></p>
 <p><span id="_Ref57760724" class="anchor"></span>Abbildung 66 Trichter_KleineR_Vereinzelung CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -455,11 +455,11 @@ wird dieser Schalter ausgelöst.
 <table>
 <thead>
 <tr class="header">
-<th><p><img src="media\image68.PNG" style="width:2.24498in;height:1.5748in" /></p>
+<th><p><img src="media/image68.PNG" style="width:2.24498in;height:1.5748in" /></p>
 <p><span id="_Ref57813429" class="anchor"></span>Abbildung 67 Halter_Schalter_KleineR_Vereinzelung mit Schalter CAD-Zeichnung</p></th>
-<th><p><img src="media\image69.png" style="width:0.97242in;height:1.5748in" /></p>
+<th><p><img src="media/image69.png" style="width:0.97242in;height:1.5748in" /></p>
 <p><span id="_Ref57813449" class="anchor"></span>Abbildung 68 Block_Schalter_KleineR_Vereinzelung an Adapter CAD-Zeichnung</p></th>
-<th><p><img src="media\image70.png" style="width:1.35629in;height:1.5748in" /></p>
+<th><p><img src="media/image70.png" style="width:1.35629in;height:1.5748in" /></p>
 <p><span id="_Toc66795191" class="anchor"></span>Abbildung 69 Zusammenbau Schalter KleineRöhre</p></th>
 </tr>
 </thead>
@@ -490,13 +490,13 @@ außerdem, dass Steine nach hinten aus der Röhre fallen können.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image71.png" style="width:1.9685in;height:1.5748in" /></p>
+<td><p><img src="media/image71.png" style="width:1.9685in;height:1.5748in" /></p>
 <p><span id="_Ref57812675" class="anchor"></span>Abbildung 70 Röhre_GroßeR_Vereinzelung[7]</p></td>
-<td><p><img src="media\image72.png" style="width:1.23864in;height:1.5748in" /></p>
+<td><p><img src="media/image72.png" style="width:1.23864in;height:1.5748in" /></p>
 <p><span id="_Ref57812841" class="anchor"></span>Abbildung 71 Speiche_GroßeR_Vereinzelung mit Anklebestücke CAD-Zeichnung</p></td>
-<td><p><img src="media\image73.png" style="width:1.05852in;height:1.5748in" /></p>
+<td><p><img src="media/image73.png" style="width:1.05852in;height:1.5748in" /></p>
 <p><span id="_Ref57812934" class="anchor"></span>Abbildung 72 Sicherungsring_GroßeR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image74.png" style="width:1.58826in;height:1.5748in" /></p>
+<td><p><img src="media/image74.png" style="width:1.58826in;height:1.5748in" /></p>
 <p><span id="_Toc66795195" class="anchor"></span>Abbildung 73 Zusammenbau Große Röhre</p></td>
 </tr>
 </tbody>
@@ -516,19 +516,19 @@ die Röhre befördert werden können.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image75.PNG" style="width:0.96875in;height:1.57416in" /></p>
+<td><p><img src="media/image75.PNG" style="width:0.96875in;height:1.57416in" /></p>
 <p><span id="_Ref57813024" class="anchor"></span>Abbildung 74 Halter_Profil_GroßeR_Vereinzelung CAD-Zeichnung</p></td>
-<td><p><img src="media\image76.png" style="width:1.38542in;height:1.57361in" /></p>
+<td><p><img src="media/image76.png" style="width:1.38542in;height:1.57361in" /></p>
 <p><span id="_Ref57813068" class="anchor"></span>Abbildung 75 Halter_Lager_GroßeR_Vereinzelung mit Deckel CAD-Zeichnung</p></td>
-<td><p><img src="media\image77.png" style="width:1.77083in;height:1.57406in" /></p>
+<td><p><img src="media/image77.png" style="width:1.77083in;height:1.57406in" /></p>
 <p><span id="_Ref57813051" class="anchor"></span>Abbildung 76 Halter_Motor_GroßeR_Vereinzelung mit Deckel CAD-Zeichnung</p></td>
-<td><p><img src="media\image78.png" style="width:1.40625in;height:1.57404in" /></p>
+<td><p><img src="media/image78.png" style="width:1.40625in;height:1.57404in" /></p>
 <p><span id="_Toc66795199" class="anchor"></span>Abbildung 77 Trichter_GroßeR_Vereinzelung mit Schild CAD-Zeichnung</p></td>
 </tr>
 </tbody>
 </table>
 
-<img src="media\image79.png" style="width:3.33047in;height:1.74101in" />
+<img src="media/image79.png" style="width:3.33047in;height:1.74101in" />
 
 <span id="_Toc66795200" class="anchor"></span>Abbildung 78 Zusammenbau
 Große Röhre CAD-Zeichnung
@@ -549,13 +549,13 @@ Position der Box im Rahmen nach links und rechts verschoben werden.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image80.png" style="width:1.5748in;height:1.5748in" /></p>
+<td><p><img src="media/image80.png" style="width:1.5748in;height:1.5748in" /></p>
 <p><span id="_Ref57813655" class="anchor"></span>Abbildung 79 Box_Portionierung [8]</p></td>
-<td><p><img src="media\image81.png" style="width:1.65409in;height:1.5748in" /></p>
+<td><p><img src="media/image81.png" style="width:1.65409in;height:1.5748in" /></p>
 <p><span id="_Ref57813677" class="anchor"></span>Abbildung 80 Adapter_Box_Portionierung mit Führung CAD-Zeichnung</p></td>
-<td><p><img src="media\image82.png" style="width:1.01286in;height:1.5748in" /></p>
+<td><p><img src="media/image82.png" style="width:1.01286in;height:1.5748in" /></p>
 <p><span id="_Ref57813703" class="anchor"></span>Abbildung 81 Halter_Lager_Portionierung CAD-Zeichnung</p></td>
-<td><p><img src="media\image83.png" style="width:0.95978in;height:1.5748in" /></p>
+<td><p><img src="media/image83.png" style="width:0.95978in;height:1.5748in" /></p>
 <p><span id="_Toc66795204" class="anchor"></span>Abbildung 82 Zusammenbau Lagerung Box Portionierung</p></td>
 </tr>
 </tbody>
@@ -575,11 +575,11 @@ Stellringe können die zwei Zahnräder auf eine Ebene gebracht werden.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image84.png" style="width:1.17485in;height:1.5748in" /></p>
+<td><p><img src="media/image84.png" style="width:1.17485in;height:1.5748in" /></p>
 <p><span id="_Ref57814030" class="anchor"></span>Abbildung 83 Zahnrad_Groß_Portionierung und Zahnrad_Klein CAD-Zeichnung</p></td>
-<td><p><img src="media\image85.png" style="width:2.15547in;height:1.5748in" /></p>
+<td><p><img src="media/image85.png" style="width:2.15547in;height:1.5748in" /></p>
 <p><span id="_Ref57814110" class="anchor"></span>Abbildung 84 Halter_Motor_Portionierung CAD-Zeichnung</p></td>
-<td><p><img src="media\image86.png" style="width:1.0451in;height:1.5748in" /></p>
+<td><p><img src="media/image86.png" style="width:1.0451in;height:1.5748in" /></p>
 <p><span id="_Toc66795207" class="anchor"></span>Abbildung 85 Zusammenbau Antrieb Portionierung CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -598,11 +598,11 @@ Schalter an der gewünschten Position auslöst.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image87.png" style="width:1.66724in;height:1.5748in" /></p>
+<td><p><img src="media/image87.png" style="width:1.66724in;height:1.5748in" /></p>
 <p><span id="_Ref57814267" class="anchor"></span>Abbildung 86 Halter_Schalter_Profil_Portionierung CAD-Zeichnung</p></td>
-<td><p><img src="media\image88.png" style="width:2.8208in;height:1.5748in" /></p>
+<td><p><img src="media/image88.png" style="width:2.8208in;height:1.5748in" /></p>
 <p><span id="_Ref57814278" class="anchor"></span>Abbildung 87 Halter_Schalter_Schlitten_Portionierung mit Schalter CAD-Zeichnung</p></td>
-<td><p><img src="media\image89.png" style="width:1.1197in;height:1.5748in" /></p>
+<td><p><img src="media/image89.png" style="width:1.1197in;height:1.5748in" /></p>
 <p><span id="_Toc66795210" class="anchor"></span>Abbildung 88 Zusammenbau Schalter Portionierung CAD-Zeichnung</p></td>
 </tr>
 </tbody>
@@ -622,13 +622,13 @@ und dessen Rahmen aufgenommen wird.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="media\image90.png" style="width:1.53441in;height:0.97893in" /></p>
+<td><p><img src="media/image90.png" style="width:1.53441in;height:0.97893in" /></p>
 <p><span id="_Ref57814460" class="anchor"></span>Abbildung 89 Halter_HX711 _Portionierung CAD-Zeichnung</p></td>
-<td><p><img src="media\image91.png" style="width:1.24712in;height:0.99921in" /></p>
+<td><p><img src="media/image91.png" style="width:1.24712in;height:0.99921in" /></p>
 <p><span id="_Ref57814659" class="anchor"></span>Abbildung 90 Halter_Wägezelle_Portionierung CAD-Zeichnung</p></td>
-<td><p><img src="media\image92.png" style="width:1.54087in;height:1.00542in" /></p>
+<td><p><img src="media/image92.png" style="width:1.54087in;height:1.00542in" /></p>
 <p><span id="_Ref57814502" class="anchor"></span>Abbildung 91 Halter_45Grad_Portionierung CAD-Zeichnung</p></td>
-<td><p><img src="media\image93.png" style="width:2.12741in;height:1.11684in" /></p>
+<td><p><img src="media/image93.png" style="width:2.12741in;height:1.11684in" /></p>
 <p><span id="_Toc66795214" class="anchor"></span>Abbildung 92 Zusammenbau Portionierung CAD-Zeichnung</p></td>
 </tr>
 </tbody>

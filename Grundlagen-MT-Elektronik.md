@@ -80,7 +80,7 @@ werden. Eine solche Schaltung findet man auch häufig bei für eine I2C
 Leitung gezeigt. Da die Serielle Kommunikation zwei Leitungen benötigt,
 wurden zwei dieser Schaltungen verbaut.
 
-<img src="media\image95.png" style="width:3.0795in;height:1.9685in" />
+<img src="media/image95.png" style="width:3.0795in;height:1.9685in" />
 
 <span id="_Ref57666467" class="anchor"></span>Abbildung 94 3,3V zu 5V
 Übersetzungsschaltung
@@ -112,7 +112,7 @@ Motortreiber entworfen wurden, wurden an die Versorgungsspannung ein
 angeschlossen. Außerdem wurde die Möglichkeit geschaffen, durch
 Shuntstecker die Schrittanzahl pro Umdrehung festzulegen (Abbildung 95).
 
-<img src="media\image97.png" style="width:6.58149in;height:1.9685in" />
+<img src="media/image97.png" style="width:6.58149in;height:1.9685in" />
 
 <span id="_Ref57667191" class="anchor"></span>Abbildung 95 Microstep
 Konfiguration TMC2209 \[9\](grundlagen-literatur#9)
@@ -178,7 +178,7 @@ eingefügt. Das Endergebnis in Abbildung 96 gesehen werden.
 Die Platine wurde dann bei JLC PCB gefertigt und per Hand bestückt. Die
 Komponenten wurden bei Conrad Elektronik bestellt.
 
-<img src="media\image98.png" style="width:3.21838in;height:1.9685in" />
+<img src="media/image98.png" style="width:3.21838in;height:1.9685in" />
 
 <span id="_Ref57306046" class="anchor"></span>Abbildung 96 Platine
 Vorderseite Unbestückt
@@ -193,7 +193,7 @@ Komponenten zu kühlen. Dieses kann dabei direkt an einem Aluminiumprofil
 angebracht werden. Nach oben hin ist das Gehäuse offen, sodass dort die
 Sensoren angesteckt werden können.
 
-<img src="media\image99.png" style="width:3.29902in;height:1.9685in" />
+<img src="media/image99.png" style="width:3.29902in;height:1.9685in" />
 
 <span id="_Ref57835196" class="anchor"></span>Abbildung 97 Gehäuse
 Raspberry CAD-Zeichnung

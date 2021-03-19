@@ -73,7 +73,7 @@ folgender Abbildung 105 zu sehen.
 
 |                                                                        |
 |------------------------------------------------------------------------|
-| <img src="media\image107.PNG" style="width:1.75in;height:2.20029in" /> |
+| <img src="media/image107.PNG" style="width:1.75in;height:2.20029in" /> |
 
 <span id="_Ref60308021" class="anchor"></span>Abbildung 105 Log-Dateien
 des Modellexecutors
@@ -106,7 +106,7 @@ obersten Ende einer Ordnerstruktur. Diese ist in Abbildung 106 sehen.
 
 |                                                                                                                                                 |
 |-------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image108.PNG" style="width:1.69815in;height:1.30226in" alt="Ein Bild, das Text enthält. Automatisch generierte Beschreibung" /> |
+| <img src="media/image108.PNG" style="width:1.69815in;height:1.30226in" alt="Ein Bild, das Text enthält. Automatisch generierte Beschreibung" /> |
 
 > <span id="_Ref60308052" class="anchor"></span>Abbildung 106
 > Ordnerstruktur Schnittstelle

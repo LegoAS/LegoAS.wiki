@@ -31,7 +31,7 @@ Sorting. Abbildung 98 zeigt eine Übersicht dieser. Beim Wechseln der
 Zustände war es wichtig, die passenden Interrupts zu aktivieren bzw. zu
 deaktivieren (siehe Kapitel Sensordatenverarbeitung Arduino).
 
-<img src="media\image100.png" style="width:3.12727in;height:1.9685in" />
+<img src="media/image100.png" style="width:3.12727in;height:1.9685in" />
 
 <span id="_Ref57305495" class="anchor"></span>Abbildung 98
 Zustandsautomat Arduino Übersicht
@@ -209,7 +209,7 @@ Leitung ausgelesen werden. Dieser besteht dabei aus 24 Bit. Nach diesem
 Auslesen müssen dann noch ein bis drei Impulse folgen, welche den
 Kanal/Verstärkung für die nächste Messung vorgeben.
 
-<img src="media\image101.png" style="width:3.12371in;height:1.9685in" />
+<img src="media/image101.png" style="width:3.12371in;height:1.9685in" />
 
 <span id="_Toc66795221" class="anchor"></span>Abbildung 99
 Kommunikationsprotokoll HX711 \[10\](grundlagen-literatur#10)
@@ -281,7 +281,7 @@ Diese kommunizieren entweder über die eingerichteten Queues oder über
 die Konfigurationsdatei. Abbildung 100 gibt einen Überblick über die
 Kommunikation zwischen den Threads.
 
-<img src="media\image103.png" style="width:5.56351in;height:1.96726in" />
+<img src="media/image103.png" style="width:5.56351in;height:1.96726in" />
 
 <span id="_Ref57305613" class="anchor"></span>Abbildung 100
 Threadkommunikation Raspberry Übersicht
@@ -318,7 +318,7 @@ initialisiert.
 Dieses Fenster soll vor allem eine ansprechende Visualisierung des
 Sortierprozesses bieten.
 
-<img src="media\image104.png" style="width:3.61391in;height:1.9685in" />
+<img src="media/image104.png" style="width:3.61391in;height:1.9685in" />
 
 <span id="_Toc66795223" class="anchor"></span>Abbildung 101
 Anzeigefenster „LEGOLAS“
@@ -344,7 +344,7 @@ sind die Modellauswahl, Sortiermodusauswahl, Kalibrierung, eine Seite
 zur manuellen Kontrolle, eine Karte, um Schrittmotorparameter
 einzustellen, und eines mit Zeitablaufeinstellungen.
 
-<img src="media\image105.png" style="width:3.31017in;height:1.9685in" />
+<img src="media/image105.png" style="width:3.31017in;height:1.9685in" />
 
 <span id="_Ref57730660" class="anchor"></span>Abbildung 102
 Einstellungsfenster "Settings"
@@ -387,7 +387,7 @@ hierbei allerdings in einen eigenen Thread ausgelagert. Dabei läuft,
 nachdem die Schaltfläche „Start Sorting“ gedrückt wurde eine
 Dauerschleife, welche im Abbildung 103 visualisiert ist.
 
-<img src="media\image106.png" style="width:3.21962in;height:5.90551in" />
+<img src="media/image106.png" style="width:3.21962in;height:5.90551in" />
 
 <span id="_Ref57733031" class="anchor"></span>Abbildung 103
 Ablaufdiagramm Sortierung

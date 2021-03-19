@@ -41,7 +41,7 @@ wird in eine Plexiglasröhre mittig ein Zwischenboden eingebracht. Die
 Lage des Zwischenbodens wird zugleich die Rotationsachse des Zylinders
 über seine Hochachse.
 
-<img src="media\image2.png" style="width:3.0197in;height:1.9685in" />
+<img src="media/image2.png" style="width:3.0197in;height:1.9685in" />
 
 <span id="_Toc66795123" class="anchor"></span>Abbildung 1 Konzept
 Erkennung Plexiglasröhre CAD-Zeichnung
@@ -88,7 +88,7 @@ Funktionsprinzipien getestet:
 Am Boden einer V-Förmigen Rinne wird eine Spindel (im Bild grau)
 eingesenkt (Abbildung 2)
 
-<img src="media\image3.png" style="width:2.72833in;height:1.9685in" />
+<img src="media/image3.png" style="width:2.72833in;height:1.9685in" />
 
 <span id="_Ref57372170" class="anchor"></span>Abbildung 2 Konzept
 Vereinzelung Spindelrinne Schnitt CAD-Zeichnung
@@ -117,7 +117,7 @@ aber noch mit einem Exzenter-Rüttel-Motor angetrieben, bewähren. Die
 Hoffnung war es, durch die Vor und Zurückbewegung die Lautstärke
 deutlich zu reduzieren.
 
-<img src="media\image4.png" style="width:3.4804in;height:1.9685in" />
+<img src="media/image4.png" style="width:3.4804in;height:1.9685in" />
 
 <span id="_Ref53921693" class="anchor"></span>Abbildung 3 Konzept
 Vereinzelung Schieberinne CAD-Zeichnung
@@ -150,7 +150,7 @@ diese.
 Zunächst wurde dies mit einer voll ummantelten Röhre geprüft, welche ein
 Loch an der Oberseite hatte, um Steine einzuführen. (Abbildung 4)
 
-<img src="media\image5.png" style="width:2.96092in;height:1.9685in" />
+<img src="media/image5.png" style="width:2.96092in;height:1.9685in" />
 
 <span id="_Ref53922568" class="anchor"></span>Abbildung 4 Konzept
 Vereinzelung Kleine Röhre Schnitt CAD-Zeichnung
@@ -166,7 +166,7 @@ Ein zweiter Ansatz für die Befüllung der Röhre war eine Art
 Gitterstruktur an deren Eingang mit einem Mittläufer in der Mitte,
 welche die Steine in die Röhre lenken sollte. (Abbildung 5)
 
-<img src="media\image6.png" style="width:4.44175in;height:1.9685in" />
+<img src="media/image6.png" style="width:4.44175in;height:1.9685in" />
 
 <span id="_Ref53923054" class="anchor"></span>Abbildung 5 Konzept
 Vereinzelung Käfig und Mitläufer CAD-Zeichnung
@@ -181,7 +181,7 @@ ca. 140° zu öffnen (Abbildung 6) und dafür die Röhre nichtmehr
 vollständig zu drehen, sondern diese in eine Pendelbewegung zu
 versetzten.
 
-<img src="media\image7.png" style="width:4.06486in;height:1.9685in" />
+<img src="media/image7.png" style="width:4.06486in;height:1.9685in" />
 
 <span id="_Ref53923715" class="anchor"></span>Abbildung 6 Konzept
 Vereinzelung Aufgeschnittene Röhre CAD-Zeichnung
@@ -212,7 +212,7 @@ Eine der ersten Ideen war dabei eine Spirale an die Unterseite der Box
 zu montieren, welche gezielt eine Anzahl an Steinen herausfördern
 könnte. (Abbildung 7)
 
-<img src="media\image8.png" style="width:3.74557in;height:1.9685in" />
+<img src="media/image8.png" style="width:3.74557in;height:1.9685in" />
 
 <span id="_Ref53925615" class="anchor"></span>Abbildung 7 Konzept
 Portionierung Spirale Schnitt CAD-Zeichnung
@@ -249,7 +249,7 @@ mehr genau gesagt werden, wie weit die Öffnung ist. Zudem wäre das
 häufige Ausbremsen des Motors nicht vorteilhaft für dessen Lebensdauer.
 Dadurch musste auch dieses Konzept verworfen werden.
 
-<img src="media\image9.png" style="width:2.35458in;height:1.9685in" />
+<img src="media/image9.png" style="width:2.35458in;height:1.9685in" />
 
 <span id="_Toc66795130" class="anchor"></span>Abbildung 8 Konzept
 Portionierung Linearaktuator CAD-Zeichnung
@@ -267,7 +267,7 @@ auf der Trommelseite zu schließen, ohne dass Steine sich verklemmen
 konnten, stellte allerdings ein derart großes Problem dar, dass auch
 dieses Konzept verworfen werden musste.
 
-<img src="media\image10.png" style="width:2.94816in;height:1.9685in" />
+<img src="media/image10.png" style="width:2.94816in;height:1.9685in" />
 
 <span id="_Ref57376378" class="anchor"></span>Abbildung 9 Konzept
 Portionierung Auswurftrommel CAD-Zeichnung
@@ -283,7 +283,7 @@ starr und verklemmen zu häufig oder sie sind zu weich und lassen die
 Steine einfach hindurchrutschen. Auch dieses Konzept wurde daher
 verworfen.
 
-<img src="media\image11.png" style="width:1.80128in;height:1.9685in" />
+<img src="media/image11.png" style="width:1.80128in;height:1.9685in" />
 
 <span id="_Ref56503007" class="anchor"></span>Abbildung 10 Konzept
 Portionierung Müslirad CAD-Zeichnung
@@ -297,7 +297,7 @@ große Übersetzung mithilfe von Zahnrädern machte dieses Konzept
 letztendlich jedoch zum Besten. Um die Steine in die Röhre zu lenken,
 können diese einfach in einen großen Auffangtrichter geleitet werden.
 
-<img src="media\image12.png" style="width:2.2742in;height:1.9685in" />
+<img src="media/image12.png" style="width:2.2742in;height:1.9685in" />
 
 <span id="_Toc66795133" class="anchor"></span>Abbildung 11 Konzept
 Portionierung Kipper CAD-Zeichnung

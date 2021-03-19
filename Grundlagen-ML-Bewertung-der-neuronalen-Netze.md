@@ -40,7 +40,7 @@ von Testdaten (links) zu Trainingsdaten (rechts) zu sehen.
 
 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image115.jpg" style="width:1.9685in;height:1.47638in" alt="Ein Bild, das rot, drinnen enthält. Automatisch generierte Beschreibung" /><img src="media\image116.jpg" style="width:1.9685in;height:1.47632in" /><img src="media\image117.jpg" style="width:1.9685in;height:1.47638in" alt="Ein Bild, das drinnen enthält. Automatisch generierte Beschreibung" /><img src="media\image118.jpg" style="width:1.9685in;height:1.47632in" /><img src="media\image119.jpg" style="width:1.9685in;height:1.47638in" alt="Ein Bild, das drinnen, rot, Szene, Konferenzraum enthält. Automatisch generierte Beschreibung" /><img src="media\image120.jpg" style="width:1.9685in;height:1.47632in" /> |
+| <img src="media/image115.jpg" style="width:1.9685in;height:1.47638in" alt="Ein Bild, das rot, drinnen enthält. Automatisch generierte Beschreibung" /><img src="media/image116.jpg" style="width:1.9685in;height:1.47632in" /><img src="media/image117.jpg" style="width:1.9685in;height:1.47638in" alt="Ein Bild, das drinnen enthält. Automatisch generierte Beschreibung" /><img src="media/image118.jpg" style="width:1.9685in;height:1.47632in" /><img src="media/image119.jpg" style="width:1.9685in;height:1.47638in" alt="Ein Bild, das drinnen, rot, Szene, Konferenzraum enthält. Automatisch generierte Beschreibung" /><img src="media/image120.jpg" style="width:1.9685in;height:1.47632in" /> |
 
 <span id="_Ref60308290" class="anchor"></span>Abbildung 116 Vergleich
 Testdaten (links) mit Trainingsdaten (rechts)
@@ -83,7 +83,7 @@ Rohdatensatzes wirft der Evaluate\_generator einen Score von \[loss =
 
 |                                                                                                                                                    |
 |----------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image121.png" style="width:2.28819in;height:1.66667in" /><img src="media\image122.png" style="width:2.36181in;height:1.74003in" /> |
+| <img src="media/image121.png" style="width:2.28819in;height:1.66667in" /><img src="media/image122.png" style="width:2.36181in;height:1.74003in" /> |
 
 > <span id="_Ref60166771" class="anchor"></span>Abbildung 117 Selbstbau
 > Genauigkeit und Verlust; Graph zeigt Verläufe trainiert auf die
@@ -111,7 +111,7 @@ Trainingsdaten. Der Validierungs-Verlust schwankt ebenfalls.
 
 |                                                                                                                                                  |
 |--------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image123.png" style="width:2.4147in;height:1.81102in" /><img src="media\image124.png" style="width:2.4147in;height:1.81102in" /> |
+| <img src="media/image123.png" style="width:2.4147in;height:1.81102in" /><img src="media/image124.png" style="width:2.4147in;height:1.81102in" /> |
 
 <span id="_Ref60308318" class="anchor"></span>Abbildung 118 LeNet
 Genauigkeit und Verlust; Graph zeigt Verläufe trainiert auf Vorne-Bilder
@@ -154,7 +154,7 @@ Datensatzes sind, hat es eine Genauigkeit von 0,94 erzielt.
 
 |                                                                                                                                                    |
 |----------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image125.png" style="width:2.45217in;height:1.83913in" /><img src="media\image126.png" style="width:2.46018in;height:1.77557in" /> |
+| <img src="media/image125.png" style="width:2.45217in;height:1.83913in" /><img src="media/image126.png" style="width:2.46018in;height:1.77557in" /> |
 
 <span id="_Ref59794071" class="anchor"></span>Abbildung 119 AlexNet
 Genauigkeit und Verlust; Modell trainiert auf Oben-Bilder
@@ -192,7 +192,7 @@ Verlauf bereits nach wenigen Epochen auf.
 
 |                                                                                                                                                    |
 |----------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image127.png" style="width:2.39403in;height:1.79545in" /><img src="media\image128.png" style="width:2.40909in;height:1.80675in" /> |
+| <img src="media/image127.png" style="width:2.39403in;height:1.79545in" /><img src="media/image128.png" style="width:2.40909in;height:1.80675in" /> |
 
 <span id="_Ref60308352" class="anchor"></span>Abbildung 120 ResNet-50
 Genauigkeit und Verlust; Graph zeigt Verläufe trainiert auf Seite-Sicht
@@ -259,7 +259,7 @@ hervor, dass das Modell keinen Lernprozess durchläuft.
 
 |                                                                                                                                                  |
 |--------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image129.png" style="width:2.3623in;height:1.77165in" /><img src="media\image130.png" style="width:2.3623in;height:1.77165in" /> |
+| <img src="media/image129.png" style="width:2.3623in;height:1.77165in" /><img src="media/image130.png" style="width:2.3623in;height:1.77165in" /> |
 
 <span id="_Ref60308490" class="anchor"></span>Abbildung 121 InceptionV3
 Genauigkeit und Verlust; Graph zeigt Verläufe trainiert auf Oben-Sicht
@@ -271,7 +271,7 @@ Evaluate\_Generator erzeugte Score ist \[0.00, 0.99\].
 
 |                                                                                                                                                  |
 |--------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image131.png" style="width:2.3623in;height:1.77165in" /><img src="media\image132.png" style="width:2.3623in;height:1.77165in" /> |
+| <img src="media/image131.png" style="width:2.3623in;height:1.77165in" /><img src="media/image132.png" style="width:2.3623in;height:1.77165in" /> |
 
 <span id="_Ref60570185" class="anchor"></span>Abbildung 122 InceptionV3
 Genauigkeit und Verlust; Graph zeigt Verläufe auf die zusammengefügten
@@ -290,7 +290,7 @@ Bilder.
 
 |                                                                                                                                                  |
 |--------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image133.png" style="width:2.3623in;height:1.77165in" /><img src="media\image134.png" style="width:2.3623in;height:1.77165in" /> |
+| <img src="media/image133.png" style="width:2.3623in;height:1.77165in" /><img src="media/image134.png" style="width:2.3623in;height:1.77165in" /> |
 
 <span id="_Ref60308506" class="anchor"></span>Abbildung 123 VGG16
 Genauigkeit und Verlust; Graph zeigt Verläufe trainiert auf Seite-Sicht
@@ -305,7 +305,7 @@ niedrigen Verlust.
 
 |                                                                                                                                                  |
 |--------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image135.png" style="width:2.3623in;height:1.77165in" /><img src="media\image136.png" style="width:2.3623in;height:1.77165in" /> |
+| <img src="media/image135.png" style="width:2.3623in;height:1.77165in" /><img src="media/image136.png" style="width:2.3623in;height:1.77165in" /> |
 
 <span id="_Ref60153744" class="anchor"></span>Abbildung 124
 InceptionResNetV2 Genauigkeit und Verlust, Graph zeigt Verläufe
@@ -345,7 +345,7 @@ Auf den Testdatensatz erzielt das Modell folgende Ergebnis:
 
 |                                                                                                                                                  |
 |--------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image137.png" style="width:2.3623in;height:1.77165in" /><img src="media\image138.png" style="width:2.3623in;height:1.77165in" /> |
+| <img src="media/image137.png" style="width:2.3623in;height:1.77165in" /><img src="media/image138.png" style="width:2.3623in;height:1.77165in" /> |
 
 <span id="_Ref60570766" class="anchor"></span>Abbildung 125
 InceptionResNetV2 Genauigkeit und Verlust, Graph zeigt Verläufe

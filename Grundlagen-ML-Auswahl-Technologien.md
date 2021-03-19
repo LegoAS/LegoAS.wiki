@@ -11,7 +11,7 @@ Die Grundidee ist der Vergleich zwischen der Performance dreier
 zusammengefügter Bilder (Beispiel siehe Abbildung 110) zu Einem und
 dreier Netze für die jeweilige Sicht auf den Lego-Stein.
 
-<img src="media\image109.jpg" style="width:4.51969in;height:1.13005in" alt="Ein Bild, das Text enthält. Automatisch generierte Beschreibung" />
+<img src="media/image109.jpg" style="width:4.51969in;height:1.13005in" alt="Ein Bild, das Text enthält. Automatisch generierte Beschreibung" />
 
 <span id="_Ref63529133" class="anchor"></span>Abbildung 110 Beispiel für
 ein zusammengefügtes Bild
@@ -65,7 +65,7 @@ Merkmale zu lernen.
 
 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <img src="media\image110.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das blau enthält. Automatisch generierte Beschreibung" /><img src="media\image111.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das gelb enthält. Automatisch generierte Beschreibung" /><img src="media\image112.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das schließen enthält. Automatisch generierte Beschreibung" /><img src="media\image113.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das grün enthält. Automatisch generierte Beschreibung" /> |
+| <img src="media/image110.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das blau enthält. Automatisch generierte Beschreibung" /><img src="media/image111.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das gelb enthält. Automatisch generierte Beschreibung" /><img src="media/image112.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das schließen enthält. Automatisch generierte Beschreibung" /><img src="media/image113.png" style="width:1.31234in;height:0.98425in" alt="Ein Bild, das grün enthält. Automatisch generierte Beschreibung" /> |
 
 <span id="_Ref60308182" class="anchor"></span>Abbildung 112 vier
 Beispiele für gerenderte Bilder mit Blender
@@ -86,7 +86,7 @@ Wahrscheinlichkeit von ca. 70%, den Baustein richtig einzuordnen.
 
 |                                                                            |
 |----------------------------------------------------------------------------|
-| <img src="media\image114.jpeg" style="width:0.84849in;height:2.06042in" /> |
+| <img src="media/image114.jpeg" style="width:0.84849in;height:2.06042in" /> |
 
 > <span id="_Ref60308205" class="anchor"></span>Abbildung 113 Ergebnisse
 > des Tests auf ungesehene Bilder
