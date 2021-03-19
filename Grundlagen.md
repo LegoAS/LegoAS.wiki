@@ -8,93 +8,59 @@ Grundlagen-ML-Fazit-und-Ausblick
 Grundlagen-ML-Schnittstelle-zur-Maschine
 Grundlagen-ML-Stand-der-Technik
 Grundlagen-ML-Teilfunktion-Erkennen
-Grundlagen-MT-Ausblick-Mechatronik
-Grundlagen-MT-Elektronik
-Grundlagen-MT-Elektrotechnisches-Konzept
-Grundlagen-MT-Konzeptfindung
-Grundlagen-MT-Mechanik-Konstruieren
-Grundlagen-MT-Mechanisches-Konzept
-Grundlagen-MT-Realisierung
-Grundlagen-MT-Software
-Grundlagen-MT-Zusammenbau-und-Inbetriebnahme
+
+
 
 # Inhaltsverzeichnis
-
-
 1. [Mechanisches Konzept](Grundlagen-MT-Mechanisches-Konzept)
+    1. [Teilfunktion: Erkennen](Grundlagen-MT-Mechanisches-Konzept#teilfunktion-erkennen)
+    1. [Teilfunktion: Vereinzeln](Grundlagen-MT-Mechanisches-Konzept#teilfunktion-vereinzeln)
+    1. [Teilfunktion: Portionieren](Grundlagen-MT-Mechanisches-Konzept#teilfunktion-portionieren)
+    1. [Teilfunktion: Lagern](Grundlagen-MT-Mechanisches-Konzept#teilfunktion-lagern)
+    1. [Teilfunktion: Ablegen](Grundlagen-MT-Mechanisches-Konzept#teilfunktion-ablegen)
+    1. [Rahmen](Grundlagen-MT-Mechanisches-Konzept#rahmen)
+1. [Elektrotechnisches Konzept](Grundlagen-MT-Elektrotechnisches-Konzept)
+    1. [Aktuatoren](Grundlagen-MT-Elektrotechnisches-Konzept#aktuatoren)
+    1. [Sensoren](Grundlagen-MT-Elektrotechnisches-Konzept#sensoren)
+1. [Realisierung der Mechanik](Grundlagen-MT-Mechanik-Konstruieren)
+    1. [Mechanik konstruieren](Grundlagen-MT-Mechanik-Konstruieren#mechanik-konstruieren)
+    1. [Rahmen](Grundlagen-MT-Mechanik-Konstruieren#rahmen-1)
+    1. [Auswurf](Grundlagen-MT-Mechanik-Konstruieren#auswurf)
+    1. [Erkennung](Grundlagen-MT-Mechanik-Konstruieren#erkennung)
+    1. [Kleine Röhre](Grundlagen-MT-Mechanik-Konstruieren#kleine-röhre-1)
+    1. [Große Röhre](Grundlagen-MT-Mechanik-Konstruieren#große-röhre)
+    1. [Portionierung](Grundlagen-MT-Mechanik-Konstruieren#portionierung)
+1. [Elektronik](Grundlagen-MT-Elektronik)
+    1. [Sensordatenverarbeitung](Grundlagen-MT-Elektronik#sensordatenverarbeitung)
+    1. [Motoransteuerung](Grundlagen-MT-Elektronik#motoransteuerung)
+    1. [Waage](Grundlagen-MT-Elektronik#waage-1)
+    1. [Kameras](Grundlagen-MT-Elektronik#kameras)
+    1. [Beleuchtung](Grundlagen-MT-Elektronik#beleuchtung-1)
+    1. [Schnittstelle Arduino Raspberry](Grundlagen-MT-Elektronik#schnittstelle-arduino-raspberry)
+    1. [Gehäuse Raspberry mit Platine](Grundlagen-MT-Elektronik#gehäuse-raspberry-mit-platine)
+    1. [Kabel und Sensoren](Grundlagen-MT-Elektronik#kabel-und-sensoren)
+1. [Softwareprogrammierung 42](Grundlagen-MT-Software)
+    1. [Programmcode Arduino Nano](Grundlagen-MT-Software#programmcode-arduino-nano)
+    1. [Kommunikation Pi Arduino](Grundlagen-MT-Software#kommunikation-pi-arduino)
+    1. [Programmcode Raspberry Pi](Grundlagen-MT-Software#programmcode-raspberry-pi)
+1. [Zusammenbau und Inbetriebnahme](Grundlagen-MT-Zusammenbau-und-Inbetriebnahme)
+    1. [Mechanischer Aufbau](Grundlagen-MT-Zusammenbau-und-Inbetriebnahme#mechanischer-aufbau)
+    1. [Elektronik](Grundlagen-MT-Zusammenbau-und-Inbetriebnahme#elektronik-1)
+    1. [Inbetriebnahme](Grundlagen-MT-Zusammenbau-und-Inbetriebnahme#inbetriebnahme)
+1. [Ausblick Mechatronik](Grundlagen-MT-Ausblick-Mechatronik)
 
-1.1. [Teilfunktion: Erkennen](grundlagen-mt-mechanisches-konzept#teilfunktion-erkennen)
 
-1.1.[Teilfunktion: Vereinzeln](grundlagen-mt-mechanisches-konzept#teilfunktion-vereinzeln)
 
-1.1.[Teilfunktion: Portionieren](grundlagen-mt-mechanisches-konzept#teilfunktion-portionieren)
 
-1.1.[Teilfunktion: Lagern](grundlagen-mt-mechanisches-konzept#teilfunktion-lagern)
 
-1.1.[Teilfunktion: Ablegen](grundlagen-mt-mechanisches-konzept#teilfunktion-ablegen)
 
-1.1.[Rahmen](grundlagen-mt-mechanisches-konzept#rahmen)
 
-1.[Elektrotechnisches Konzept](grundlagen-mt-elektrotechnisches-konzept)
 
-1.1.[Aktuatoren](grundlagen-mt-elektrotechnisches-konzept#aktuatoren)
 
-1.1.[Sensoren](grundlagen-mt-elektrotechnisches-konzept#sensoren)
 
-1.[Realisierung der Mechanik](grundlagen-mt-realisierung)
 
-1.1.[Mechanik konstruieren](grundlagen-mt-realisierung#mechanik-konstruieren)
 
-1.1.[Rahmen](grundlagen-mt-realisierung#rahmen-1)
 
-1.1.[Auswurf](grundlagen-mt-realisierung#auswurf)
-
-1.1.[Erkennung](grundlagen-mt-realisierung#erkennung)
-
-1.1.[Kleine Röhre](grundlagen-mt-realisierung#kleine-röhre-1)
-
-1.1.[Große Röhre](grundlagen-mt-realisierung#große-röhre)
-
-1.1.[Portionierung](grundlagen-mt-realisierung#portionierung)
-
-[1.4. Elektronik 35](#elektronik)
-
-[1.4.1. Sensordatenverarbeitung 35](#sensordatenverarbeitung)
-
-[1.4.2. Motoransteuerung 35](#motoransteuerung)
-
-[1.4.3. Waage 35](#waage-1)
-
-[1.4.4. Kameras 36](#kameras)
-
-[1.4.5. Beleuchtung 36](#beleuchtung-1)
-
-[1.4.6. Schnittstelle Arduino Raspberry
-37](#schnittstelle-arduino-raspberry)
-
-[1.4.7. Gehäuse Raspberry mit Platine
-41](#gehäuse-raspberry-mit-platine)
-
-[1.4.8. Kabel und Sensoren 41](#kabel-und-sensoren)
-
-[1.5. Softwareprogrammierung 42](#softwareprogrammierung)
-
-[1.5.1. Programmcode Arduino Nano 42](#programmcode-arduino-nano)
-
-[1.5.2. Kommunikation Pi Arduino 48](#kommunikation-pi-arduino)
-
-[1.5.3. Programmcode Raspberry Pi 49](#programmcode-raspberry-pi)
-
-[1.6. Zusammenbau und Inbetriebnahme
-55](#zusammenbau-und-inbetriebnahme)
-
-[1.6.1. Mechanischer Aufbau 55](#mechanischer-aufbau)
-
-[1.6.2. Elektronik 56](#elektronik-1)
-
-[1.6.3. Inbetriebnahme 56](#inbetriebnahme)
-
-[Ausblick 58](#ausblick)
 
 [2. Einleitung Teilfunktion Erkennen](#einleitung-teilfunktion-erkennen)
 
