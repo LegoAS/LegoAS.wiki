@@ -1,4 +1,4 @@
-Dieser Artikel beschreibt die Grundlagen des LegoLAS. Es basiert auf den Bachelorarbeiten von Vinzenz Malke und Markus Steuerer und den Vorarbeiten des LegoLAS-Projekt-Teams aus dem Sommersemester 2019
+Dieser Artikel beschreibt die Grundlagen des LegoLAS. Er basiert auf den Bachelorarbeiten von Vinzenz Malke und Markus Steuerer und den Vorarbeiten des LegoLAS-Projekt-Teams aus dem Sommersemester 2019
 
 # Inhaltsverzeichnis
 1. [Mechanisches Konzept](Grundlagen-MT-Mechanisches-Konzept)
