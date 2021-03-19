@@ -1,16 +1,5 @@
 Dieser Artikel beschreibt die Grundlagen des LegoLAS. Es basiert auf den Bachelorarbeiten von Vinzenz Malke und Markus Steuerer und den Vorarbeiten des LegoLAS-Projekt-Teams aus dem Sommersemester 2019
 
-
-
-Grundlagen-ML-Auswahl-Technologien
-Grundlagen-ML-Bewertung-der-neuronalen-Netze
-Grundlagen-ML-Fazit-und-Ausblick
-Grundlagen-ML-Schnittstelle-zur-Maschine
-Grundlagen-ML-Stand-der-Technik
-Grundlagen-ML-Teilfunktion-Erkennen
-
-
-
 # Inhaltsverzeichnis
 1. [Mechanisches Konzept](Grundlagen-MT-Mechanisches-Konzept)
     1. [Teilfunktion: Erkennen](Grundlagen-MT-Mechanisches-Konzept#teilfunktion-erkennen)
@@ -48,88 +37,45 @@ Grundlagen-ML-Teilfunktion-Erkennen
     1. [Elektronik](Grundlagen-MT-Zusammenbau-und-Inbetriebnahme#elektronik-1)
     1. [Inbetriebnahme](Grundlagen-MT-Zusammenbau-und-Inbetriebnahme#inbetriebnahme)
 1. [Ausblick Mechatronik](Grundlagen-MT-Ausblick-Mechatronik)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[2. Einleitung Teilfunktion Erkennen](#einleitung-teilfunktion-erkennen)
-
-[2.1. Funktionsstruktur 60](#funktionsstruktur)
-
-[3. Stand der Technik 61](#stand-der-technik)
-
-[3.1. Bibliotheken und Frameworks 61](#bibliotheken-und-frameworks)
-
-[3.2. Lokales Framework für das Erstellen eines neuronalen Netzes
-61](#lokales-framework-für-das-erstellen-eines-neuronalen-netzes)
-
-[4. Schnittstelle zur Maschine 63](#schnittstelle-zur-maschine)
-
-[5. Auswahl Technologien 67](#auswahl-technologien)
-
-[5.1. Ansätze 67](#ansätze)
-
-[5.2. Auswahl der neuronalen Netze 67](#auswahl-der-neuronalen-netze)
-
-[5.3. Ansatz mit Bilder-Rendering 68](#ansatz-mit-bilder-rendering)
-
+1. [Einleitung Teilfunktion Erkennen](Grundlagen-ML-Teilfunktion-Erkennen)
+    1. [Funktionsstruktur](Grundlagen-ML-Teilfunktion-Erkennen#funktionsstruktur)
+1. [Stand der Technik](Grundlagen-ML-Stand-der-Technik)
+    1. [Bibliotheken und Frameworks](Grundlagen-ML-Stand-der-Technik#bibliotheken-und-frameworks)
+    1. [Lokales Framework für das Erstellen eines neuronalen Netzes](Grundlagen-ML-Stand-der-Technik#lokales-framework-für-das-erstellen-eines-neuronalen-netzes)
+1. [Schnittstelle zur Maschine](Grundlagen-ML-Schnittstelle-zur-Maschine)
+1. [Auswahl Technologien](Grundlagen-ML-Auswahl-Technologien)
+    1. [Ansätze](Grundlagen-ML-Auswahl-Technologien#ansätze)
+    1. [Auswahl der neuronalen Netze](Grundlagen-ML-Auswahl-Technologien#auswahl-der-neuronalen-netze)
+    1. [Ansatz mit Bilder-Rendering](Grundlagen-ML-Auswahl-Technologien#ansatz-mit-bilder-rendering)
 1. [Anwendung der neuronalen Netze](Grundlagen-ML-Anwendung-der-neuronalen-Netze)
-
-1.1. [Selbstbau Netz](Grundlagen-ML-Anwendung-der-neuronalen-Netze#selbstbau-netz)
-
-1.1. [Lenet](Grundlagen-ML-Anwendung-der-neuronalen-Netze#lenet)
-
-1.1. [AlexNet](Grundlagen-ML-Anwendung-der-neuronalen-Netze#alexnet)
-
-1.1. [ResNet-50](Grundlagen-ML-Anwendung-der-neuronalen-Netze#resnet-50)
-
-1.1. [InceptionV3](Grundlagen-ML-Anwendung-der-neuronalen-Netze#inceptionv3)
-
-1.1. [VGG16](Grundlagen-ML-Anwendung-der-neuronalen-Netze#vgg16)
-
-1.1. [InceptionResNetV2](Grundlagen-ML-Anwendung-der-neuronalen-Netze#inceptionresnetv2)
-
-[7. Bewertung der neuronalen Netze 73](#bewertung-der-neuronalen-netze)
-
-[7.1. Die neuronalen Netze im Einsatz
-74](#die-neuronalen-netze-im-einsatz)
-
-[7.1.1. Selbstbau Netz 75](#selbstbau-netz-1)
-
-[7.1.2. LeNet 75](#lenet-1)
-
-[7.1.3. AlexNet 76](#alexnet-1)
-
-[7.1.4. ResNet-50 77](#resnet-50-1)
-
-[7.1.5. InceptionV3 78](#inceptionv3-1)
-
-[7.1.6. VGG16 79](#vgg16-1)
-
-[7.1.7. InceptionResNetV2 80](#inceptionresnetv2-1)
-
-[8. Fazit und Ausblick 82](#fazit-und-ausblick)
+    1. [Selbstbau Netz](Grundlagen-ML-Anwendung-der-neuronalen-Netze#selbstbau-netz)
+    1. [Lenet](Grundlagen-ML-Anwendung-der-neuronalen-Netze#lenet)
+    1. [AlexNet](Grundlagen-ML-Anwendung-der-neuronalen-Netze#alexnet)
+    1. [ResNet-50](Grundlagen-ML-Anwendung-der-neuronalen-Netze#resnet-50)
+    1. [InceptionV3](Grundlagen-ML-Anwendung-der-neuronalen-Netze#inceptionv3)
+    1. [VGG16](Grundlagen-ML-Anwendung-der-neuronalen-Netze#vgg16)
+    1. [InceptionResNetV2](Grundlagen-ML-Anwendung-der-neuronalen-Netze#inceptionresnetv2)
+1. [Bewertung der neuronalen Netze](Grundlagen-ML-Bewertung-der-neuronalen-Netze)
+    1. [Die neuronalen Netze im Einsatz](Grundlagen-ML-Bewertung-der-neuronalen-Netze#die-neuronalen-netze-im-einsatz)
+    1. [Selbstbau Netz](Grundlagen-ML-Bewertung-der-neuronalen-Netze#selbstbau-netz-1)
+    1. [LeNet](Grundlagen-ML-Bewertung-der-neuronalen-Netze#lenet-1)
+    1. [AlexNet](Grundlagen-ML-Bewertung-der-neuronalen-Netze#alexnet-1)
+    1. [ResNet-50](Grundlagen-ML-Bewertung-der-neuronalen-Netze#resnet-50-1)
+    1. [InceptionV3](Grundlagen-ML-Bewertung-der-neuronalen-Netze#inceptionv3-1)
+    1. [VGG16](Grundlagen-ML-Bewertung-der-neuronalen-Netze#vgg16-1)
+    1. [InceptionResNetV2](Grundlagen-ML-Bewertung-der-neuronalen-Netze#inceptionresnetv2-1)
+1. [Fazit und Ausblick](Grundlagen-ML-Fazit-und-Ausblick)
 
 
 
 
-### Legosteine \[11\]
+### Legosteine
 
 Die Marke Lego® ist geschützt. Diese Arbeit steht in keinerlei
 Zusammenhang mit der LEGO Gruppe. Es wird lediglich der Begriff Lego als
-Synonym für Klemmbausteine verwendet. \[12\]
+Synonym für Klemmbausteine verwendet.
 
-#### 3D Druck
+### 3D Druck
 
 Für dieses Projekt wurde dabei ein Prusa i3 MK3s verwendet. Dieser ist
 durch ein gutes Preis-Leistungs-Verhältnis unangefochtener Sieger in
@@ -138,7 +84,7 @@ seiner Klasse.
 Als Filament wurde hauptsächlich PLA von DAS FILAMENT
 (https://www.dasfilament.de/) in der Farbe „Königsblau“ verwendet.
 
-#### Onshape
+### Onshape
 
 Für die Entwicklung im CAD wurde entschieden, das im Internet frei
 verfügbare CAD-Tool Onshape zu verwenden. Onshape ist ein Web-basiertes
