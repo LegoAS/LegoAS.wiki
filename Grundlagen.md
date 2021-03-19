@@ -1,12 +1,30 @@
 Dieser Artikel beschreibt die Grundlagen des LegoLAS. Es basiert auf den Bachelorarbeiten von Vinzenz Malke und Markus Steuerer und den Vorarbeiten des LegoLAS-Projekt-Teams aus dem Sommersemester 2019
 
 
+Grundlagen-Literatur
+Grundlagen-ML-Anwendung-der-neuronalen-Netze
+Grundlagen-ML-Auswahl-Technologien
+Grundlagen-ML-Bewertung-der-neuronalen-Netze
+Grundlagen-ML-Fazit-und-Ausblick
+Grundlagen-ML-Schnittstelle-zur-Maschine
+Grundlagen-ML-Stand-der-Technik
+Grundlagen-ML-Teilfunktion-Erkennen
+Grundlagen-MT-Ausblick-Mechatronik
+Grundlagen-MT-Elektronik
+Grundlagen-MT-Elektrotechnisches-Konzept
+Grundlagen-MT-Konzeptfindung
+Grundlagen-MT-Mechanik-Konstruieren
+Grundlagen-MT-Mechanisches-Konzept
+Grundlagen-MT-Realisierung
+Grundlagen-MT-Software
+Grundlagen-MT-Zusammenbau-und-Inbetriebnahme
+
 # Inhaltsverzeichnis
 
 
-1.[Mechanisches Konzept](grundlagen-mt-mechanisches-konzept)
+1. [Mechanisches Konzept](Grundlagen-MT-Mechanisches-Konzept)
 
-1.1.[Teilfunktion: Erkennen](grundlagen-mt-mechanisches-konzept#teilfunktion-erkennen)
+1.1. [Teilfunktion: Erkennen](grundlagen-mt-mechanisches-konzept#teilfunktion-erkennen)
 
 1.1.[Teilfunktion: Vereinzeln](grundlagen-mt-mechanisches-konzept#teilfunktion-vereinzeln)
 
