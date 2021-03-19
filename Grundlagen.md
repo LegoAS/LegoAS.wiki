@@ -1,8 +1,7 @@
 Dieser Artikel beschreibt die Grundlagen des LegoLAS. Es basiert auf den Bachelorarbeiten von Vinzenz Malke und Markus Steuerer und den Vorarbeiten des LegoLAS-Projekt-Teams aus dem Sommersemester 2019
 
 
-Grundlagen-Literatur
-Grundlagen-ML-Anwendung-der-neuronalen-Netze
+
 Grundlagen-ML-Auswahl-Technologien
 Grundlagen-ML-Bewertung-der-neuronalen-Netze
 Grundlagen-ML-Fazit-und-Ausblick
@@ -97,8 +96,7 @@ Grundlagen-MT-Zusammenbau-und-Inbetriebnahme
 
 [Ausblick 58](#ausblick)
 
-[2. Einleitung Teilfunktion Erkennen
-60](#einleitung-teilfunktion-erkennen)
+[2. Einleitung Teilfunktion Erkennen](#einleitung-teilfunktion-erkennen)
 
 [2.1. Funktionsstruktur 60](#funktionsstruktur)
 
@@ -119,21 +117,21 @@ Grundlagen-MT-Zusammenbau-und-Inbetriebnahme
 
 [5.3. Ansatz mit Bilder-Rendering 68](#ansatz-mit-bilder-rendering)
 
-[6. Anwendung der neuronalen Netze 70](#anwendung-der-neuronalen-netze)
+1. [Anwendung der neuronalen Netze](Grundlagen-ML-Anwendung-der-neuronalen-Netze)
 
-[6.1.1. Selbstbau Netz 71](#selbstbau-netz)
+1.1. [Selbstbau Netz](Grundlagen-ML-Anwendung-der-neuronalen-Netze#selbstbau-netz)
 
-[6.1.2. Lenet 71](#lenet)
+1.1. [Lenet](Grundlagen-ML-Anwendung-der-neuronalen-Netze#lenet)
 
-[6.1.3. AlexNet 71](#alexnet)
+1.1. [AlexNet](Grundlagen-ML-Anwendung-der-neuronalen-Netze#alexnet)
 
-[6.1.4. ResNet-50 71](#resnet-50)
+1.1. [ResNet-50](Grundlagen-ML-Anwendung-der-neuronalen-Netze#resnet-50)
 
-[6.1.5. InceptionV3 71](#inceptionv3)
+1.1. [InceptionV3](Grundlagen-ML-Anwendung-der-neuronalen-Netze#inceptionv3)
 
-[6.1.6. VGG16 72](#vgg16)
+1.1. [VGG16](Grundlagen-ML-Anwendung-der-neuronalen-Netze#vgg16)
 
-[6.1.7. InceptionResNetV2 72](#inceptionresnetv2)
+1.1. [InceptionResNetV2](Grundlagen-ML-Anwendung-der-neuronalen-Netze#inceptionresnetv2)
 
 [7. Bewertung der neuronalen Netze 73](#bewertung-der-neuronalen-netze)
 
