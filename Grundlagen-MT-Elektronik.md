@@ -97,6 +97,31 @@ Platine.
 Neben der oben erwähnten Übersetzungsschaltung wurden am Arduino alle
 Komponenten, wie in Tabelle 1 zu sehen, angeschlossen.
 
+| Pin | Function                          | Verbunden mit (Platine) | Jetzt                         |
+|-----|-----------------------------------|-------------------------|-------------------------------|
+| D0  | TX PI                             | BSS138->PI              | -                             |
+| D1  | RX PI                             | BSS138->PI              | -                             |
+| D2  | Dir Box                           | StepperDriver           | -                             |
+| D3  | Step Box                          | StepperDriver           | -                             |
+| D4  | Dir Det                           | StepperDriver           | -                             |
+| D5  | Step Det                          | StepperDriver           | -                             |
+| D6  | Dir Aus                           | StepperDriver           | -                             |
+| D7  | Step Aus                          | StepperDriver           | -                             |
+| D8  | Dir Klein                         | StepperDriver           | -                             |
+| D9  | Step Klein                        | StepperDriver           | -                             |
+| D10 | Dir Groß                          | StepperDriver           | -                             |
+| D11 | StepGroß                          | StepperDriver           | -                             |
+| D12 | Enable alle --- eine Leitung      | AlleStepperDriver       | -                             |
+| D13 | unbelegt, nicht nach außen gelegt | NICHT                   | -                             |
+|     |                                   |                         |                               |
+| A0  | Det-Calib-Sensor                  | Pullup                  | ohne Pullup - 5V.Pin.GND      |
+| A1  | Aus-Calib-Sensor                  | Pullup                  | ohne Pullup - 5V.Pin.GND      |
+| A2  | SCK Pin, Loadcell                 | Pullup                  | gemeinsam: 5V, DOUT, SCK, GND |
+| A3  | DOUT Pin Loadcell                 | Pullup                  |                               |
+| A4  | FallDetect                        | Jumper Pullup           | 4Pin- 5V, DATA, GND           |
+| A5  | FallDetect                        | Jumper Pullup           | 4Pin- 5V, DATA, GND           |
+| A6  | Endstop Kleine                    | Jumper Pullup           | -                             |
+| A7  | Endstop Box                       | Jumper Pullup           | -                             |
 <span id="_Ref63515430" class="anchor"></span>Tabelle 1 Diagramm
 Pinbelegung Arduino
 
