@@ -252,6 +252,41 @@ hinterlegt, ob bei dem Befehl noch zusätzliche Daten übertragen werden.
 Diese wurde auf die ganzen Zahlen beschränkt. Eine vollständige Liste
 aller Befehle kann Tabelle 2 entnommen werden:
 
+| ASCII-Value | Character | VAL Y/N | Funktion                | In Python |
+|-------------|-----------|---------|-------------------------|-----------|
+| 40          | (         | Y       | DetectAngel Rotation    | 0         |
+| 41          | )         | Y       | Bucket Rotation         | 1         |
+| 42          | *         | Y       | Small Angle Input       | 2         |
+| 43          | +         | Y       | Speed Bog set           | 3         |
+| 44          | ,         | Y       | remove weight in gramm  | 4         |
+| 45          | -         | N       | disable/enable outputs  | 5         |
+|             |           |         |                         |           |
+| 65          | A         | Y       | small call with offset  | 11        |
+| 66          | B         | Y       | box cal with offset     | 12        |
+| 67          | C         | Y       | DET cal with offset     | 13        |
+| 68          | D         | Y       | AUS cal with offset     | 14        |
+| 69          | E         | N       | small call w/ os        | 15        |
+| 70          | F         | N       | box cal w/ os           | 16        |
+| 71          | G         | N       | DET cal w/ os           | 17        |
+| 72          | H         | N       | AUS cal w/ os           | 18        |
+|             |           |         |                         |           |
+| 73          | I         | Y       | threshold box           | 22        |
+| 74          | J         | Y       | SpeedErk                | 23        |
+| 75          | K         | Y       | AccErk                  | 24        |
+| 76          | L         | Y       | SpeedAus                | 25        |
+| 77          | M         | Y       | AccAus                  | 26        |
+| 78          | N         | Y       | SpeedKl                 | 27        |
+| 79          | O         | Y       | AccKL                   | 28        |
+|             |           |         |                         |           |
+| 111         | o         | N       | Switch into Sorting     | 20        |
+| 112         | p         | N       | Switch into IDLE        | 9         |
+| 113         | q         | N       | Switch into CALIB       | 10        |
+| 114         | r         | N       | return to sorting state | 6         |
+| 118         | v         | N       | print version           | 7         |
+| 119         | w         | N       | print weight            | 8         |
+| 120         | x         | N       | set Box                 | 19        |
+| 121         | y         | N       | weight diff printout    | 21        |
+
 <span id="_Ref63515260" class="anchor"></span>Tabelle 2 Befehle Serielle
 Schnittstelle
 
