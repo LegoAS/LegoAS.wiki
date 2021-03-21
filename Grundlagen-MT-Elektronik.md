@@ -122,6 +122,7 @@ Komponenten, wie in Tabelle 1 zu sehen, angeschlossen.
 | A5  | FallDetect                        | Jumper Pullup           | 4Pin- 5V, DATA, GND           |
 | A6  | Endstop Kleine                    | Jumper Pullup           | -                             |
 | A7  | Endstop Box                       | Jumper Pullup           | -                             |
+
 <span id="_Ref63515430" class="anchor"></span>Tabelle 1 Diagramm
 Pinbelegung Arduino
 
